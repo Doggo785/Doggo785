@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently studying at CESI Engineering School.<br>🌱 I’m currently learning C++ and Cybersecurity<br>⚡ Fun fact I like dogs, cybersecurity and dogs who master cybersecurity<br>📫 How to reach me: stephane.plathey@proton.me
+🔭 I’m currently studying at CESI Engineering School.<br>🌱 I’m currently learning C# and Cybersecurity<br>⚡ Fun fact I like dogs, cybersecurity and dogs who master cybersecurity<br>📫 How to reach me: stephane.plathey@proton.me
 
 
 ## 🌐 Socials:
@@ -20,5 +20,3 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Doggo785&icon=5&color=7)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
