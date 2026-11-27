@@ -1,22 +1,40 @@
-# 💫 About Me:
-🔭 I’m currently studying at CESI Engineering School.<br>🌱 I’m currently learning C# and Cybersecurity<br>⚡ Fun fact I like dogs, cybersecurity and dogs who master cybersecurity<br>📫 How to reach me: stephane.plathey@proton.me
+<!-- Profile README. Visuals are generated: scripts/gen.mjs (daily GitHub Action) + scripts/ribbon.mjs (ListFM ribbon). -->
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Stéphane Plathey, engineering apprentice at ArianeGroup. Web apps, Linux/Docker homelab, heading into cybersecurity.">
+  <a href="https://listfm.doggolabs.fr" title="ListFM: the ribbon comes from its own renderer. Click to open it."><img src="assets/listfm-ribbon.gif" width="100%" alt="ListFM's ember ribbon, animated. Links to listfm.doggolabs.fr"></a>
+</p>
 
+<img src="assets/h-about.svg" width="100%" alt="01 About">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/codingdoggo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/st%C3%A9phane-plathey/) 
+I'm an engineering apprentice at **ArianeGroup** and a computer science student at **CESI** (engineering degree, 2028).
 
-# 💻 Tech Stack:
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Doggo785&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Doggo785&theme=gruvbox_light&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Doggo785&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Outside work I build things I use every day. [ListFM](https://github.com/Doggo785/ListFM) turns my Last.fm history into playlists and rebuilds them on a schedule. A Debian box at home runs about 30 containers (media, photos, passwords, game servers, monitoring), and keeping it patched and watched is how I got into security.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Doggo785&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
+That's where I'm heading now: infrastructure hardening and detection. I'm looking for a **12 to 17 week security internship abroad, June to October 2027**, funded by Erasmus+.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Doggo785&limit=5&theme=gruvbox_light&combine_all_yearly_contributions=true)
+<img src="assets/h-projects.svg" width="100%" alt="02 Projects">
 
----
-[![](https://visitcount.itsvg.in/api?id=Doggo785&icon=5&color=7)](https://visitcount.itsvg.in)
+<p>
+  <a href="https://github.com/Doggo785/ListFM"><img src="assets/card-listfm.svg" width="49%" alt="ListFM"></a>
+  <!-- homelab card: uncomment once github.com/Doggo785/homelab is public
+  <a href="https://github.com/Doggo785/homelab"><img src="assets/card-homelab.svg" width="49%" alt="homelab"></a>
+  -->
+  <a href="https://github.com/Doggo785/EasySave"><img src="assets/card-easysave.svg" width="49%" alt="EasySave"></a>
+  <a href="https://github.com/Doggo785/MonStage"><img src="assets/card-monstage.svg" width="49%" alt="MonStage"></a>
+</p>
+
+<img src="assets/h-stack.svg" width="100%" alt="03 Stack">
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,php&theme=dark" height="44" alt="C#, .NET, Python, JavaScript, PHP">&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react,fastapi,laravel,postgres&theme=dark" height="44" alt="React, FastAPI, Laravel, PostgreSQL">&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,git&theme=dark" height="44" alt="Linux, Docker, Cloudflare, Git">
+</p>
+
+<img src="assets/h-numbers.svg" width="100%" alt="04 Numbers">
+
+<img src="assets/stats.svg" width="100%" alt="GitHub stats, regenerated daily">
+
+<img src="assets/h-contact.svg" width="100%" alt="05 Contact">
+
+[LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-plathey/) · [stephane.plathey@proton.me](mailto:stephane.plathey@proton.me) · [listfm.doggolabs.fr](https://listfm.doggolabs.fr)
